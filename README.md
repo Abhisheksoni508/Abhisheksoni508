@@ -1,135 +1,42 @@
-<p align="center">
-  <img src="assets/header.svg" width="900" alt="Abhishek Soni — Software Engineer" />
-</p>
+# Abhishek Soni
+**Software Developer & AI Engineer** · United Kingdom
 
-<p align="center">
-  <sub>
-    BSc (Hons) Computer Science · University of Greenwich · 2026<br/>
-    Building production software across backend systems, full-stack products, data, and applied machine learning.
-  </sub>
-</p>
+I founded Kitabri to bring my family’s Mumbai bookshop online. I built the storefront readers use to find affordable books and the tools booksellers use to fulfil orders. My AI work asks a different engineering question: when sensor readings get noisy, how should a model decide whether an engine can keep running?
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/abhisheksoni9/">
-    <img src="assets/linkedin-btn.svg" height="34" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://kitabri.in/">
-    <img src="assets/kitabri-btn.svg" height="34" alt="Kitabri" />
-  </a>
-</p>
+I use **Claude Code** and **OpenAI Codex** to prototype features, trace bugs and refactor code. I review the diffs and test the changes before shipping. My everyday stack includes **Python, React, PostgreSQL and Docker**.
 
-<br/>
+[LinkedIn](https://www.linkedin.com/in/abhisheksoni9/) · [Kitabri](https://kitabri.in/) · [Predictive maintenance research](https://github.com/Abhisheksoni508/uncertainty-aware-predictive-maintenance-rl)
+
+## Selected work
+
+### Kitabri · Founder & full-stack developer
+
+I launched Kitabri with Navin Bookshop as its first merchant. Readers can browse the catalogue, pay through Razorpay and track an order. On the other side of the same order, a bookseller can update fulfilment and see their earnings after commission. I built both sides with **React, Django REST Framework and PostgreSQL**. The marketplace has processed **75+ customer orders**.
+
+[Explore the live bookshop →](https://kitabri.in/)
+
+### Predictive maintenance · Applied AI research
+
+For my Computer Science dissertation at the University of Greenwich, I trained five **PyTorch LSTM** models on NASA C-MAPSS turbofan data to estimate remaining engine life. A **Deep Q-Network (DQN)** uses the models’ disagreement to decide whether to wait or schedule maintenance. A separate safety supervisor can override a risky decision to wait.
+
+With the supervisor switched off and sensor noise at the highest level tested, the agent that could see uncertainty had a **13.0% simulated failure rate**. The same evaluation gave **50.4%** for the baseline agent with the uncertainty inputs hidden.
+
+[Explore the code and experiments →](https://github.com/Abhisheksoni508/uncertainty-aware-predictive-maintenance-rl) · [View the research archive →](https://doi.org/10.5281/zenodo.20629755)
+
+## Skills & tools
+
+| Area | What I use |
+| --- | --- |
+| Languages | Python, JavaScript, TypeScript, SQL, Java, C/C++, R |
+| Backend & frontend | FastAPI, Django REST Framework, PostgreSQL, React, Next.js, Tailwind CSS |
+| AI & data | PyTorch, TensorFlow, scikit-learn, pandas, NumPy, Streamlit |
+| Development & delivery | Claude Code, OpenAI Codex, Docker, Git, GitHub, Linux, pytest, Cloudflare |
+| Analysis & reporting | Power BI, Tableau, Excel, Matplotlib |
 
 ## Experience
 
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <strong><a href="https://kitabri.in/">Kitabri ↗</a></strong><br/>
-      <sub>Founder &amp; Full-Stack Software Engineer</sub><br/>
-      <sub>2025 — Present</sub>
-    </td>
-    <td valign="top">
-      Founded and engineered a production book marketplace supporting <strong>700+ monthly visitors</strong>, <strong>450+ live listings</strong>, and <strong>75+ customer orders</strong>. Own the full product lifecycle across catalogue workflows, discovery, ordering, responsive UI, deployment, and production iteration.
-      <br/><br/>
-      <code>Django</code> <code>React</code> <code>PostgreSQL</code> <code>Razorpay</code> <code>Cloudflare</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <strong>NovAzure</strong><br/>
-      <sub>Software Engineering Intern</sub><br/>
-      <sub>Jun 2025 — Sep 2025</sub>
-    </td>
-    <td valign="top">
-      Engineered four FastAPI services, React features, and data pipelines combining six source datasets for Net Zero reporting. Improved maintainability and helped reduce manual reporting effort by <strong>25%</strong>.
-      <br/><br/>
-      <code>FastAPI</code> <code>React</code> <code>Python</code> <code>Data Pipelines</code> <code>Jira</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <strong>Freelance Client Work</strong><br/>
-      <sub>Full-Stack Engineer</sub><br/>
-      <sub>2025 — Present</sub>
-    </td>
-    <td valign="top">
-      Delivered six business websites for four clients in three-to-five-week cycles, covering requirements, responsive interfaces, forms, reusable components, deployment support, iteration, and technical handover.
-      <br/><br/>
-      <code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <strong>University of Greenwich</strong><br/>
-      <sub>Data Research Assistant</sub><br/>
-      <sub>Jan 2025 — Jun 2025</sub>
-    </td>
-    <td valign="top">
-      Cleaned and analysed <strong>10,000+ institutional records</strong>, building stakeholder-ready dashboards and quantitative workflows supporting REC and Athena Swan submissions and a forthcoming peer-reviewed publication.
-      <br/><br/>
-      <code>Python</code> <code>Excel</code> <code>Power BI</code> <code>Data Analysis</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <strong>University of Greenwich</strong><br/>
-      <sub>IT Service Desk Analyst</sub><br/>
-      <sub>Oct 2025 — Present</sub>
-    </td>
-    <td valign="top">
-      Provide first-line support across hardware, software, accounts, classroom systems, equipment loans, incident triage, and technical documentation in a high-volume user environment.
-      <br/><br/>
-      <code>Technical Support</code> <code>Incident Triage</code> <code>Windows</code> <code>Documentation</code>
-    </td>
-  </tr>
-</table>
+- **NovAzure · Software Engineering Intern.** Built four FastAPI services and React components for Net Zero reporting. Combined six source datasets into reporting pipelines and helped cut manual reporting effort by 25%.
+- **University of Greenwich · Data Research Assistant.** Cleaned and analysed 10,000+ institutional records and built Power BI dashboards for the university’s equality reporting.
+- **Freelance · Full-stack developer.** Delivered six business websites for four clients, from the first requirements conversation through deployment and handover.
 
-<br/>
-
-## Selected Work
-
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <strong>Predictive IoT Maintenance</strong><br/>
-      <sub>Final-Year Research Project</sub>
-    </td>
-    <td valign="top">
-      Built an uncertainty-aware maintenance framework combining LSTM ensembles, a DQN decision agent, and a safety supervisor. Achieved <strong>0% simulated crashes</strong>, reduced maintenance penalties by <strong>55%</strong>, and improved robustness under noisy sensor conditions by <strong>18%</strong>.
-      <br/><br/>
-      <code>Python</code> <code>PyTorch</code> <code>LSTM</code> <code>DQN</code> <code>NASA C-MAPSS</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <strong>Customer Churn Analysis</strong><br/>
-      <sub>Applied Data Project</sub>
-    </td>
-    <td valign="top">
-      Analysed more than 10,000 telecom customer records, identified major churn drivers, and built a predictive model achieving <strong>78% accuracy</strong> with clear visual reporting.
-      <br/><br/>
-      <code>Python</code> <code>Pandas</code> <code>Matplotlib</code> <code>Tableau</code>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## Technical Toolkit
-
-| Area | Technologies |
-|:--|:--|
-| **Languages** | `Python` · `JavaScript` · `TypeScript` · `Java` · `C/C++` · `SQL` · `R` |
-| **AI / ML** | `PyTorch` · `TensorFlow` · `scikit-learn` · `Reinforcement Learning` · `LSTM` · `DQN` · `Pandas` · `NumPy` |
-| **Backend** | `FastAPI` · `Django` · `Django REST Framework` · `REST APIs` · `Authentication` |
-| **Frontend** | `React` · `Next.js` · `Tailwind CSS` · `Responsive Interfaces` |
-| **Data & Infrastructure** | `PostgreSQL` · `Docker` · `Linux` · `GitHub` · `Power BI` · `Cloudflare` |
-| **AI-Native Development** | `Claude Code` · `Codex` · `Prompt Engineering` · `Agentic Workflows` |
-
-<br/>
-
-<p align="center">
-  <sub>United Kingdom · Open to software engineering, backend, AI/ML, and full-stack opportunities</sub>
-</p>
+Open to software development and AI engineering opportunities. [Get in touch on LinkedIn →](https://www.linkedin.com/in/abhisheksoni9/)
