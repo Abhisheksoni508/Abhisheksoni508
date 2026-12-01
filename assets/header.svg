@@ -1,42 +1,25 @@
-<svg viewBox="0 0 900 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
-  <title id="title">Abhishek Soni</title>
-  <desc id="description">Software Engineer focused on AI systems, full-stack products, and data platforms.</desc>
-
-  <rect x="0.5" y="0.5" width="899" height="209" rx="12" fill="#0d1117" stroke="#30363d"/>
-
-  <line x1="64" y1="38" x2="836" y2="38" stroke="#21262d" stroke-width="1"/>
-  <circle cx="64" cy="38" r="3.5" fill="#58a6ff"/>
-
-  <text
-    x="450"
-    y="91"
-    text-anchor="middle"
-    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-    font-size="46"
-    font-weight="650"
-    letter-spacing="-1.5"
-    fill="#f0f6fc"
-  >Abhishek Soni</text>
-
-  <text
-    x="450"
-    y="128"
-    text-anchor="middle"
-    font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace"
-    font-size="17"
-    font-weight="500"
-    letter-spacing="0.6"
-    fill="#58a6ff"
-  >SOFTWARE ENGINEER</text>
-
-  <text
-    x="450"
-    y="160"
-    text-anchor="middle"
-    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-    font-size="14"
-    fill="#8b949e"
-  >AI systems · full-stack products · data platforms</text>
-
-  <line x1="390" y1="184" x2="510" y2="184" stroke="#30363d" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="202" viewBox="0 0 960 202" role="img" aria-labelledby="title desc">
+  <title id="title">Abhishek Soni — Software Developer &amp; AI Engineer</title>
+  <desc id="desc">Ivory lettering beside a charcoal Art Deco skyline and a narrow beam of gold light.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101216"/>
+      <stop offset=".64" stop-color="#181c21"/>
+      <stop offset="1" stop-color="#272b2d"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d3ac66" stop-opacity="0"/>
+      <stop offset="1" stop-color="#e7bc71" stop-opacity=".46"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="202" fill="url(#night)"/>
+  <path d="M560 0h183l108 146z" fill="url(#beam)"/>
+  <g fill="#1e2328" stroke="#353837" stroke-width="1">
+    <path d="M540 202v-30h29v-24h32v54zm76 0v-83h12v-12h21v12h13v83zm67 0v-55h29v-17h24v72zm214 0v-127h16V63h22v12h16v127z"/>
+  </g>
+  <path fill="#11151a" d="M558 202v-15h44v-20h45v35zm116 0v-77h12v-13h18v13h12v77zm48 0v-61h18v-9h19v70zm41 0v-86h14V94h8V78h5l4-40 4 40h5v16h8v22h14v86zm66 0v-54h22v-7h6v7h16v54zm57 0v-39h33v-27h41v66z"/>
+  <path d="M794 44v33m-8 19h16m-22 22h28m-17 6v44m6-44v44" fill="none" stroke="#b2945e" stroke-opacity=".58"/>
+  <path d="M38 44h48" stroke="#d9b66f" stroke-width="3"/>
+  <text x="35" y="116" font-family="Helvetica Neue, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-2.8" fill="#f4f1e8">Abhishek Soni</text>
+  <text x="38" y="157" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="500" fill="#e3c489">Software Developer &amp; AI Engineer</text>
 </svg>
