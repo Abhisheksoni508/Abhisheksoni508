@@ -1,10 +1,14 @@
-**[LinkedIn ↗](https://www.linkedin.com/in/abhisheksoni9/)** &nbsp; · &nbsp; **[Kitabri ↗](https://kitabri.in/)**
+**[LinkedIn ↗](https://www.linkedin.com/in/abhisheksoni9/)** &nbsp; · &nbsp; **[Flowflix ↗](https://flowflix.dev/)** &nbsp; · &nbsp; **[Kitabri ↗](https://kitabri.in/)**
 
 ![Abhishek Soni — Software Developer & AI Engineer](./assets/header.svg)
 
 ### NovAzure · Software Engineering Intern
 
 Built **four FastAPI services** and React components for Net Zero reporting. Combined six datasets into a reporting pipeline that helped cut manual reporting effort by **25%**.
+
+### Flowflix · Founder & Full-Stack Engineer
+
+I run Flowflix, a UK web design agency for small businesses. For [The Hair Extension Cave](https://flowflix.dev/work/the-hair-extension-cave/), I rebuilt the WordPress site around consultations and a WooCommerce shop while keeping the salon’s existing Ovatu booking system.
 
 ### Kitabri · Founder & Full-Stack Developer
 
